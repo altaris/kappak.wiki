@@ -1,1 +1,5 @@
-Welcome to the kappak wiki!
+kappak
+======
+
+* [Arguments](Arguments.md)
+* [Maths](Maths.md)

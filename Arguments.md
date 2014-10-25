@@ -34,7 +34,7 @@ For each key, the default value is the first specified.
 * `lineSpacing` (any decimal number, `1` by default) : Specifies the line spacing. Redefines the `baselinestretch` command.
 * `margins` (`normal`, `reduced`, `minimal`) : Specifies the margins size.
 * `scriptStyle` (`normal`, `euler`, `rsfs`) : Specifies which package (none, `eulerscript`, or `mathrsfs`) is to be used for the mathematical script style.
-* `titlePageStyle` (`normal`, `classic`, `bar`, `gm`, `gb`, ``) : Specifies the title page model.
+* `titlePageStyle` (`normal`, `classic`, `bar`, `gm`, `gb`) : Specifies the title page model.
 * `version` (`0406`) : Specifies the kappak version to be used.
 
 # Kappak version

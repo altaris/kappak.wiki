@@ -32,15 +32,15 @@ Then I suggest you whach Beaking Bad. GREAT show, though a bit slow. Well, slow 
 
 # Already whatched it
 
-Then maybe it's time for me to take about disclaimers. I'll start with the classical
+Then maybe it's time for me to talk about disclaimers. I'll start with the classical
 
-	This package comes "as is", and with no warranty of any kind, and blablabla
+	This package comes "as is", with no warranty of any kind, and blablabla
 
 Also, as told before, it changes some time. I try to make it retrocompatible so as to recompile documents I created some time ago. This is achieved trough the version system (explained in the Arguments section). But then again, it doesn't perfectly work, and I'm too lazy to look into it when my life doesn't depend on recompiling a file I crated last year. Seriously though, the package doesn't change in a major way _that_ often. Nonetheless, let me copypasta :
 
-	This package comes "as is", and with no warranty of any kind, and blablabla
+	This package comes "as is", with no warranty of any kind, and blablabla
 
-Also, I put it (the package) under the [MIT](http://opensource.org/licenses/MIT) license. Why so ? Because it is simple and permissive. You can modify, distribute it. You can even use it to become rich (commercial use, that is). Well that was more an open door for me, 'cause I'd like to become rich, but whatever, it's open for you too. What this licence also tells is that I can be held responsible if you computer takes fire while compiling this package.
+Also, I put it (the package) under the [MIT](http://opensource.org/licenses/MIT) license. Why so ? Because it is simple and permissive. You can modify, distribute it. You can even use it to become rich (commercial use, that is). Well that was more an open door for me, 'cause I'd like to become rich, but whatever, it's open for you too. What this licence also tells is that I cannot be held responsible if you computer takes fire while compiling this package.
 
 Well, I think I said everything I needed. Maybe it's time I _actually_ write something useful in the wiki. Maybe it's also time I stop pretending I'm working by writing this absurd(ly large) wiki front page so as to procrastinate important stuff I should be doing.
 

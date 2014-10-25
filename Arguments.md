@@ -1,6 +1,3 @@
-Arguments
-=========
-
 This page explains argument that can be used while loading the `kappak` package.
 
 # Simple arguments

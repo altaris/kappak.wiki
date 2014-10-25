@@ -42,6 +42,6 @@ For each key, the default value is the first specified.
 
 # Kappak version
 
-The first version of Kappak to introduce verioning is `0406`. There is alias to specifies versions :
+The first version of Kappak to introduce versioning is `0406`. There is alias to specifies versions :
 * `alpha` : `0407`,
 * `bellatrix` : `0409`.

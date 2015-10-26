@@ -4,16 +4,15 @@ This page explains argument that can be used while loading the `kappak` package.
 
 The name are built on the following simple rule : `+something` adds something, `-something` removes (or doesn't add) something, and `something` changes the behavior of something.
 
-* `-autoPackageInclusion` : prevents `kappak` from loading packages. Nevertheless, the following package will be included : `ifthen` and `keyval`.
 * `+beamer` : Adapts `kappak` commands name to `beamer`. This argument will be removed soon, do not use...
 * `+compatibility` : Uses the compatibility module.
 * `+maths` : Defines maths-related commands. This argument is equivalent to all the `+math.*` arguments combined.
-* `+maths.arrows` : Mathematical arrows.
-* `+maths.categories` : Commands for category theory.
-* `+maths.characterAccents` : Accents for letters and greek letters.
-* `+maths.characterStyles` : Styles for letters.
-* `+maths.misc` : Miscalenous commands that are maths-related.
-* `+maths.operators` : Mathematical operators.
+* `+maths.arrows` : Mathematical arrows. This argument will be removed soon, use `+maths` instead.
+* `+maths.categories` : Commands for category theory. This argument will be removed soon, use `+maths` instead.
+* `+maths.characterAccents` : Accents for letters and greek letters. This argument will be removed soon, use `+maths` instead.
+* `+maths.characterStyles` : Styles for letters. This argument will be removed soon, use `+maths` instead.
+* `+maths.misc` : Miscalenous commands that are maths-related. This argument will be removed soon, use `+maths` instead.
+* `+maths.operators` : Mathematical operators. This argument will be removed soon, use `+maths` instead.
 * `maths.scriptCategories` : Uses the script style for categories.
 * `maths.swapNumbers` : Makes numbers be displayed before the theorem name, rather than after.
 * `+maths.theoremEnvs` : Defines the theorem environments.
@@ -40,5 +39,6 @@ For each key, the default value is the first specified.
 # Kappak version
 
 The first version of Kappak to introduce versioning is `0406`. There is alias to specifies versions :
-* `alpha` : `0407`,
-* `bellatrix` : `0409`.
+* `alpha` : `0407`
+* `bellatrix` : `0409`
+* `cortana`: `0410`

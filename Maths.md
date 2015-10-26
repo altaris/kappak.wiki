@@ -96,4 +96,4 @@
 
 ## Category style
 
-`cat`, for letters (any case) only.
+`cat`, for letters (any case) only, e.g. `\catCC`.

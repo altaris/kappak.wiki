@@ -15,6 +15,8 @@ For instance :
 * `\hatalpha` for an "alpha" with a hat ;
 * `\barH` for a "h" with a bar.
 
+If that is not explicit enough, you can have a look at [this](tex/letters.pdf).
+
 # Styles
 
 Enabled with the option `+maths.characterStyles`. The avaible styles are :
@@ -42,3 +44,4 @@ Enabled with the option `+maths.characterAccents`.
 * `u` : underline ;
 * `uu` : two underlines ;
 * `vec` : right arrow.
+

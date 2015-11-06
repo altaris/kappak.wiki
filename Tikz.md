@@ -1,14 +1,12 @@
-# Tikz
-
 Those command allow to quicly insert commutative diagram made with love and `tikz`. [Here](tex/diagrams.pdf) is an example file.
 
-## Generalities
+# Generalities
 
-### Size
+## Size
 
 Firstly, the command `diagramsize` can be used to specify the size of the diagrams. It takes two arguments, respectively the row separator size and column separator size, both in `em`.
 
-### Styles
+## Styles
 
 Commutative diagram involve arrows. Those can be customized using the `???diagramarrows` and `???diagramlines`, where `???` is the appropriate diagram type, e.g. `squarediagramlines`. The avaible arrow styles are:
 * `` (nothing): accounts for `->`
@@ -33,7 +31,7 @@ Line styles are:
 
 Note that styles are persistent. The command `rds` can be used to reset them.
 
-## Square diagrams
+# Square diagrams
 
 The style setters take 4 arguments.
 * `squarediagramarrows`
@@ -44,7 +42,7 @@ The square diagrams commands take 8 arguments: the first 4 for objects, and last
 * `pushoutdiagram`
 * `pullbackdiagram`
 
-## Triangle diagrams
+# Triangle diagrams
 
 The style setters take 3 arguments.
 * `trianglediagramarrows`
@@ -60,7 +58,7 @@ The triangle diagram commands take 6 arguments: the first 3 for objects, and the
 * `triangleRdiagram`: Right
 * `triangleDdiagram`: Down
 
-## Other diagrams
+# Other diagrams
 
 * `eqdiagram`
 * `coeqdiagram`

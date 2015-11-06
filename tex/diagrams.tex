@@ -1,0 +1,123 @@
+\documentclass[a4paper, 8pt]{article}
+
+\usepackage[cortana, +maths, +tikz, langage = english]{kappak}
+
+\title{Diagrams with \texttt{kappak}}
+\author{Me}
+\date{Today}
+
+\begin{document}
+
+\maketitle
+
+A simple square diagram:
+
+\begin{verbatim}
+\squarediagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta}
+\end{verbatim}
+\[ \squarediagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta} \]
+
+Let's apply styles:
+\begin{verbatim}
+\squarediagramarrows{->>}{<-}{-}{}
+\squarediagramlines{}{--}{}{=}
+\squarediagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta}
+\end{verbatim}
+\squarediagramarrows{->>}{<-}{-}{}
+\squarediagramlines{}{--}{}{=}
+\[ \squarediagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta} \]
+
+Don't forget to remove styles! (once you don't need them anymore)
+\begin{verbatim}
+\rds
+\end{verbatim}
+\rds
+
+Here are the other diagrams:
+\begin{verbatim}
+\pushoutdiagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta}
+\end{verbatim}
+\[ \pushoutdiagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta} \]
+
+\begin{verbatim}
+\pullbackdiagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta}
+\end{verbatim}
+\[ \pullbackdiagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta} \]
+
+\begin{verbatim}
+\triangleULdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleULdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+\begin{verbatim}
+\triangleURdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleURdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+\begin{verbatim}
+\triangleDLdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleDLdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+\begin{verbatim}
+\triangleDRdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleDRdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+\begin{verbatim}
+\triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+Note the default direction of the arrows. You can change that by applying some style:
+\begin{verbatim}
+\trianglediagramarrows{<-}{}{}
+\triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\trianglediagramarrows{<-}{}{}
+\[ \triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+Heck, let's apply more styles:
+\begin{verbatim}
+\trianglediagramlines{..}{}{=}
+\triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\trianglediagramlines{..}{}{=}
+\[ \triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+Notice how the first arrow is still reversed. That's why you want to use
+\begin{verbatim}
+\rds
+\end{verbatim}
+\rds
+
+Continuing the exibition:
+
+\begin{verbatim}
+\triangleLdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleLdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+\begin{verbatim}
+\triangleRdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleRdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+\begin{verbatim}
+\triangleDdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
+\end{verbatim}
+\[ \triangleDdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
+
+Those last two special diagrams don't have style commands.
+
+\begin{verbatim}
+\eqdiagram{E}{A}{B}{K}{e}{f}{g}{\exists ! \tildU}{u}
+\end{verbatim}
+\[ \eqdiagram{E}{A}{B}{K}{e}{f}{g}{\exists ! \tildU}{u} \]
+
+\begin{verbatim}
+\coeqdiagram{A}{B}{C}{K}{f}{g}{c}{u}{\exists ! \tildU}
+\end{verbatim}
+\[ \coeqdiagram{A}{B}{C}{K}{f}{g}{c}{u}{\exists ! \tildU} \]
+
+\end{document}

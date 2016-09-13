@@ -1,3 +1,27 @@
+# Arrows
+
+* `epi`, an alias for `twoheadrightarrow`
+* `incl`, an alias for `hookrightarrow`
+* `leftepi`
+* `leftincl`
+* `longepi`
+* `longincl`
+* `longleftepi`
+* `longleftincl`
+* `longmono`
+* `longmultimap`
+* `longtwoheadleftarrow`
+* `longtwoheadrightarrow`
+* `mono`, an alias for `rightarrowtail`
+* `twoheadleftarrow`
+* `twoheadrightarrow`
+* `xepi`
+* `xincl`
+* `xleftepi`
+* `xleftincl`
+* `xtwoheadleftarrow`
+* `xtwoheadrightarrow`
+
 # Operators
 
 * `Ann`
@@ -68,4 +92,4 @@
 
 ## Category style
 
-`cat`, for letters (any case) only, e.g. `\catCC`.
+Use prefix `cat`, for letters (any case) only, e.g. `\catCC`.

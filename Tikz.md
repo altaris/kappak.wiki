@@ -8,7 +8,7 @@ Firstly, the command `diagramsize` can be used to specify the size of the diagra
 
 ## Styles
 
-Commutative diagram involve arrows. Those can be customized using the `???diagramarrows` and `???diagramlines`, where `???` is the appropriate diagram type, e.g. `squarediagramlines`. The avaible arrow styles are:
+Commutative diagram involve arrows. Those can be customized using the `diagramarrows` and `diagramlines` commands, both having 4 arguments. The avaible arrow styles are:
 * `` (nothing): accounts for `->`
 * `->`: normal
 * `<-`: reverse direction
@@ -31,24 +31,12 @@ Line styles are:
 
 Note that styles are persistent. The command `rds` can be used to reset them.
 
-# Square diagrams
-
-The style setters take 4 arguments.
-* `squarediagramarrows`
-* `squarediagramlines`
-
-The square diagrams commands take 8 arguments: the first 4 for objects, and last 4 for morphisms.
+The square diagrams commands take 8 arguments: the first 4 for nodes, and last 4 for arrow labels.
 * `squarediagram`: yup, just a square
 * `pushoutdiagram`
 * `pullbackdiagram`
 
-# Triangle diagrams
-
-The style setters take 3 arguments.
-* `trianglediagramarrows`
-* `trianglediagramlines`
-
-The triangle diagram commands take 6 arguments: the first 3 for objects, and the last 3 for morphisms.
+The triangle diagram commands take 6 arguments: the first 3 for nodes, and the last 3 for arrow labels.
 * `triangleULdiagram`: "UL" stand for "Upper Left cornered"
 * `triangleURdiagram`: Upper Right
 * `triangleDLdiagram`: Down Left (yeah "Lower" would have been more consistent, but "L" was already taken for "Left"...)
@@ -58,7 +46,6 @@ The triangle diagram commands take 6 arguments: the first 3 for objects, and the
 * `triangleRdiagram`: Right
 * `triangleDdiagram`: Down
 
-# Other diagrams
-
+There's also those diagrams, taking 6 arguments: the first 3 for nodes, and the last 3 for arrow labels.
 * `eqdiagram`
 * `coeqdiagram`

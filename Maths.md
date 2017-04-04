@@ -35,7 +35,8 @@
 * `colim`
 * `dom`
 * `Dom`
-* `End`
+* `End` (displays "end" with a lowercase "e")
+* `END` (displays "End" with an uppercase "E")
 * `Ext`
 * `ev`
 * `Frac`
@@ -82,6 +83,7 @@
 * `Mon`
 * `Op`
 * `Pos`
+* `pSh`
 * `Ring`
 * `Set`
 * `SET`

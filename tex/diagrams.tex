@@ -1,6 +1,6 @@
 \documentclass[a4paper, 8pt]{article}
 
-\usepackage[cortana, +maths, +tikz, langage = english]{kappak}
+\usepackage[durotan, +tikz]{kappak}
 
 \title{Diagrams with \texttt{kappak}}
 \author{Me}
@@ -10,7 +10,9 @@
 
 \maketitle
 
-A simple square diagram:
+Options: \texttt{durotan, +tikz}.
+
+Here's simple square diagram:
 
 \begin{verbatim}
 \squarediagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta}
@@ -19,12 +21,12 @@ A simple square diagram:
 
 Let's apply styles:
 \begin{verbatim}
-\squarediagramarrows{->>}{<-}{-}{}
-\squarediagramlines{}{--}{}{=}
+\diagramarrows{->>}{<-}{-}{}
+\diagramlines{}{--}{}{=}
 \squarediagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta}
 \end{verbatim}
-\squarediagramarrows{->>}{<-}{-}{}
-\squarediagramlines{}{--}{}{=}
+\diagramarrows{->>}{<-}{-}{}
+\diagramlines{}{--}{}{=}
 \[ \squarediagram{A}{B}{C}{D}{\alpha}{\beta}{\gamma}{\delta} \]
 
 Don't forget to remove styles! (once you don't need them anymore)
@@ -71,18 +73,18 @@ Here are the other diagrams:
 
 Note the default direction of the arrows. You can change that by applying some style:
 \begin{verbatim}
-\trianglediagramarrows{<-}{}{}
+\diagramarrows{<-}{}{}{}
 \triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
 \end{verbatim}
-\trianglediagramarrows{<-}{}{}
+\diagramarrows{<-}{}{}{}
 \[ \triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
 
 Heck, let's apply more styles:
 \begin{verbatim}
-\trianglediagramlines{..}{}{=}
+\diagramlines{..}{}{=}{}
 \triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma}
 \end{verbatim}
-\trianglediagramlines{..}{}{=}
+\diagramlines{..}{}{=}{}
 \[ \triangleUdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
 
 Notice how the first arrow is still reversed. That's why you want to use
@@ -108,16 +110,18 @@ Continuing the exibition:
 \end{verbatim}
 \[ \triangleDdiagram{A}{B}{C}{\alpha}{\beta}{\gamma} \]
 
-Those last two special diagrams don't have style commands.
+\begin{verbatim}
+\eqdiagram{A}{B}{C}{f}{g}{h}
+\end{verbatim}
+\[ \eqdiagram{A}{B}{C}{f}{g}{h} \]
 
 \begin{verbatim}
-\eqdiagram{E}{A}{B}{K}{e}{f}{g}{\exists ! \tildU}{u}
+\diagramarrows{c->}{}{->>}{}
+\diagramlines{..}{--}{=}{}
+\coeqdiagram{A}{B}{C}{f}{g}{h}
 \end{verbatim}
-\[ \eqdiagram{E}{A}{B}{K}{e}{f}{g}{\exists ! \tildU}{u} \]
-
-\begin{verbatim}
-\coeqdiagram{A}{B}{C}{K}{f}{g}{c}{u}{\exists ! \tildU}
-\end{verbatim}
-\[ \coeqdiagram{A}{B}{C}{K}{f}{g}{c}{u}{\exists ! \tildU} \]
+\diagramarrows{c->}{}{->>}{}
+\diagramlines{..}{--}{=}{}
+\[ \coeqdiagram{A}{B}{C}{f}{g}{h} \]
 
 \end{document}

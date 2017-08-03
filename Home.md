@@ -1,7 +1,3 @@
-# Why ?
-
-Well, kappa is a greek letter, and as a maths addict, I tend to work with greek letters quite often. On the other hand, you'll find the "pak" of package, which kappak precisely is (a package). So put together, you obtain "kappak". And it reads the same way both ways ! So funny !!! (God what have I done with my life...)
-
 # What ?
 
 As previously written on the readme file of the repository (have you read it yet ?), this package regroups functionalities I find useful, from general style of LaTeX documents (title page, chatper style, header / footer, ...), to more specific maths related commands (commutative diagrams, category theory, ...). Consequelty, it might not be as useful for you as it is for me, but you are welcome to give a try ;)
@@ -41,7 +37,3 @@ Also, as told before, it changes some time. I try to make it retrocompatible so 
 	This package comes "as is", with no warranty of any kind, and blablabla
 
 Also, I put it (the package) under the [MIT](http://opensource.org/licenses/MIT) license. Why so ? Because it is simple and permissive. You can modify, distribute it. You can even use it to become rich (commercial use, that is). Well that was more an open door for me, 'cause I'd like to become rich, but whatever, it's open for you too. What this licence also tells is that I cannot be held responsible if you computer takes fire while compiling this package.
-
-Well, I think I said everything I needed. Maybe it's time I _actually_ write something useful in the wiki. Maybe it's also time I stop pretending I'm working by writing this absurd(ly large) wiki front page so as to procrastinate important stuff I should be doing.
-
-So bye !

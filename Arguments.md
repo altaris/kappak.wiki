@@ -40,3 +40,4 @@ The first version of Kappak to introduce versioning is `0406`. There is alias to
 * `bellatrix`: `0409`
 * `cortana`: `0410`
 * `durotan`: `0411`
+* `eientei`: `0412`

@@ -13,7 +13,7 @@ The name are built on the following simple rule: `+something` adds something, `-
 * `+maths.operators`: Mathematical operators. This argument will be removed soon, use `+maths` instead.
 * `+maths.theoremEnvs`: Defines the theorem environments.
 * `-maths.theoremStyles`: Make all theorem be displayed using the same font. Usually, remarks are italic whereas definitions are bold.
-* `+misc`: Miscalenous commands.
+* `-misc`: Removes miscalenous group.
 * `+tikz`: Declares the `tikz` commands.
 
 # Keyval arguments
@@ -21,6 +21,7 @@ The name are built on the following simple rule: `+something` adds something, `-
 For each key, the default value is the first specified.
 
 * `bbStyle` (`normal`, `bbold`): Changes the `mathbb` command.
+* `bibliographyStyle` (`plain`, any value for the classical BibTeX `bibliographystyle`): forwards bibliography style.
 * `categoryStyle` (`script`, `bf`, `rm`, `sf`, `tt`): Stype to be used for (mathematical) categories.
 * `chapterStyle` (`normal`, `cb`, `rb`): Changes the chapter style.
 * `encoding` (all values supported by `inputenc`): Specifies the encoding used.

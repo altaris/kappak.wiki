@@ -1,4 +1,4 @@
-Those command allow to quicly insert commutative diagram made with love and `tikz`. [Here](tex/diagrams.pdf) is an example file.
+Those command allow to quicly insert commutative diagram made with love and `tikz`. [Here](https://github.com/altaris/kappak/raw/master/test/test.pdf) is an example file.
 
 # Generalities
 

@@ -1,4 +1,3 @@
-
 # How does it work ?
 
 Very well thank you. More precisely, the style and accent related commands are all build on the same scheme :
@@ -15,7 +14,7 @@ For instance :
 * `\hatalpha` for an "alpha" with a hat ;
 * `\barH` for a "h" with a bar.
 
-If that is not explicit enough, you can have a look at [this](tex/letters.pdf).
+If that is not explicit enough, you can have a look at [this](https://github.com/altaris/kappak/raw/master/test/test.pdf).
 
 # Styles
 

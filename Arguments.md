@@ -24,7 +24,6 @@ For each key, the default value is the first specified.
 * `bibliographyStyle` (`plain`, any value for the classical BibTeX `bibliographystyle`): forwards bibliography style.
 * `categoryStyle` (`script`, `bf`, `rm`, `sf`, `tt`): Stype to be used for (mathematical) categories.
 * `chapterStyle` (`normal`, `cb`, `rb`): Changes the chapter style.
-* `encoding` (all values supported by `inputenc`): Specifies the encoding used.
 * `headerFooterStyle` (`normal`, `classic`, `cb`, `empty`): Specifies the header and the footer style. If other than `normal`, the `fancyhdr` package will be included.
 * `fontSet` (`normal`, `alternate`): Specifies the font set used.
 * `language` (`english`, `french`): Specifies the langage in which the document is written. 

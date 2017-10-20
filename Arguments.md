@@ -25,7 +25,7 @@ For each key, the default value is the first specified.
 * `categoryStyle` (`script`, `bf`, `rm`, `sf`, `tt`): Stype to be used for (mathematical) categories.
 * `chapterStyle` (`normal`, `cb`, `rb`): Changes the chapter style.
 * `headerFooterStyle` (`normal`, `classic`, `cb`, `empty`): Specifies the header and the footer style. If other than `normal`, the `fancyhdr` package will be included.
-* `fontSet` (`normal`, `alternate`): Specifies the font set used.
+* `fontSet` (`normal`, `alternate`, `xcharter`): Specifies the font set used.
 * `language` (`english`, `french`): Specifies the langage in which the document is written. 
 * `lineSpacing` (any decimal number, `1` by default): Specifies the line spacing. Redefines the `baselinestretch` command.
 * `margins` (`normal`, `reduced`, `minimal`): Specifies the margins size.

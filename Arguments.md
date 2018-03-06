@@ -14,6 +14,7 @@ The name are built on the following simple rule: `+something` adds something, `-
 * `+maths.theoremEnvs`: Defines the theorem environments.
 * `-maths.theoremStyles`: Make all theorem be displayed using the same font. Usually, remarks are italic whereas definitions are bold.
 * `-misc`: Removes miscalenous group.
+* `+stix`: Includes the `stix` package. Some `stix` command may not be defined as expected, the `kappak` commands having priority. For not, `\barV` is the only such conflict.
 * `+tikz`: Declares the `tikz` commands.
 
 # Keyval arguments
